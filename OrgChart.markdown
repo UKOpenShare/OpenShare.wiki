@@ -1,0 +1,1 @@
+![Org chart](https://gitlab.doc.ic.ac.uk/files/note/1904/OpenShare_Org_Chart.jpg)
