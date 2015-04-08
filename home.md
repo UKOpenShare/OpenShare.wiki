@@ -33,8 +33,6 @@
 
 [Java code for Client and Server implementations of AMQP](JavaAMQPImplementation)
 
-[Central Config File](CentConf)
-
 [Imperial SMTP Configuration](imperial-smtp-host)
 
 ### Working Out
